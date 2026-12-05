@@ -1,0 +1,24 @@
+VN-engine
+Copyright (C) 2026 Boeriss
+
+Repository: https://github.com/Pisaua/VN-engine
+Contact (Telegram): https://t.me/parliamentt_t
+
+This project is licensed under the GNU General Public License v3.0 (GPL-3.0).
+
+What you CAN do:
+- Use, copy, modify, and distribute this datapack (including in maps, servers, or commercial projects).
+
+What you MUST do:
+- Credit the original author (Boeriss) and keep all copyright notices intact.
+- State any significant changes made to the files.
+- Distribute any modified or derivative work under the exact same GPL-3.0 license (open source).
+- Include a copy of the GPL-3.0 license with your distribution.
+
+What you CANNOT do:
+- Remove copyright notices or claim authorship.
+- Close the source code or relicense this work under a proprietary/different license.
+- Hold the author liable (this datapack is provided "AS IS", without warranty of any kind).
+
+Full license text:
+https://www.gnu.org/licenses/gpl-3.0.html
