@@ -1,0 +1,2 @@
+комната_спальНЯ - execute in minecraft:overworld run tp @s 8.03 -59.00 8.44 -833.95 3.17
+комната_спальНЯ_стол - execute in minecraft:overworld run tp @s 10.87 -58.94 7.47 -175.75 16.22
