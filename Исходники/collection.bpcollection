@@ -1,0 +1,16 @@
+{
+	"format_version": 1,
+	"uuid": "2d63bfff-4091-76c5-534b-5607d4faf576",
+	"settings": {
+		"target_minecraft_version": "26.3",
+		"resource_pack_export_mode": "folder",
+		"data_pack_export_mode": "folder",
+		"resource_pack": "C:\\Users\\poros\\AppData\\Roaming\\ElyPrismLauncher\\instances\\26.3 - Map-Maker\\minecraft\\resourcepacks\\NOVELLA",
+		"data_pack": "C:\\Users\\poros\\AppData\\Roaming\\ElyPrismLauncher\\instances\\26.3 - Map-Maker\\minecraft\\saves\\Novella TEST\\datapacks\\nvaj"
+	},
+	"blueprints": [
+		"./bye.ajblueprint",
+		"./main_menu.ajblueprint",
+		"./boeriss.ajblueprint"
+	]
+}

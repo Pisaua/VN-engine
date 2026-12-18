@@ -1,0 +1,291 @@
+{
+  "version": 1,
+  "activePresetId": "preset_mx87jvrc_wxy1",
+  "autoSaveFolder": "",
+  "fileNamePattern": "{project}_{preset}_{index}",
+  "quickSaveCounter": 1,
+  "showViewportOverlay": true,
+  "showCameraGizmo": false,
+  "presets": [
+    {
+      "id": "player_34_front",
+      "name": "Игрок 3/4 Спереди",
+      "projection": "orthographic",
+      "target": [
+        1.24,
+        18.01,
+        0.02
+      ],
+      "yaw": 1.25,
+      "pitch": 1.5,
+      "distance": 64,
+      "roll": 0,
+      "position": [
+        -0.156,
+        19.685,
+        -63.943
+      ],
+      "orthoHeight": 34.52,
+      "fov": 35,
+      "width": 512,
+      "height": 512,
+      "lockAspect": false,
+      "cropEnabled": false,
+      "crop": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 1,
+        "y2": 1
+      },
+      "cropOutputMode": "exact",
+      "autoCrop": false,
+      "autoCropPadding": 8,
+      "shading": true,
+      "brightness": 50,
+      "lightSide": 0,
+      "lightColor": "#ffffff",
+      "antiAliasing": "ssaa2",
+      "pixelate": 1
+    },
+    {
+      "id": "player_front",
+      "name": "Игрок Спереди",
+      "projection": "orthographic",
+      "target": [
+        0,
+        16,
+        0
+      ],
+      "yaw": 0,
+      "pitch": 0,
+      "distance": 64,
+      "roll": 0,
+      "position": [
+        0,
+        16,
+        -64
+      ],
+      "orthoHeight": 38,
+      "fov": 35,
+      "width": 512,
+      "height": 512,
+      "lockAspect": false,
+      "cropEnabled": false,
+      "crop": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 1,
+        "y2": 1
+      },
+      "cropOutputMode": "exact",
+      "autoCrop": false,
+      "autoCropPadding": 8,
+      "shading": true,
+      "brightness": 50,
+      "lightSide": 0,
+      "lightColor": "#ffffff",
+      "antiAliasing": "ssaa2",
+      "pixelate": 1
+    },
+    {
+      "id": "player_side_right",
+      "name": "Игрок Правый бок",
+      "projection": "orthographic",
+      "target": [
+        0,
+        16,
+        0
+      ],
+      "yaw": 90,
+      "pitch": 0,
+      "distance": 64,
+      "roll": 0,
+      "position": [
+        -64,
+        16,
+        0
+      ],
+      "orthoHeight": 38,
+      "fov": 35,
+      "width": 512,
+      "height": 512,
+      "lockAspect": false,
+      "cropEnabled": false,
+      "crop": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 1,
+        "y2": 1
+      },
+      "cropOutputMode": "exact",
+      "autoCrop": false,
+      "autoCropPadding": 8,
+      "shading": true,
+      "brightness": 50,
+      "lightSide": 0,
+      "lightColor": "#ffffff",
+      "antiAliasing": "ssaa2",
+      "pixelate": 1
+    },
+    {
+      "id": "player_iso",
+      "name": "Изометрия 2D (2:1)",
+      "projection": "orthographic",
+      "target": [
+        0,
+        16,
+        0
+      ],
+      "yaw": 45,
+      "pitch": 30,
+      "distance": 72,
+      "roll": 0,
+      "position": [
+        -44.091,
+        52,
+        -44.091
+      ],
+      "orthoHeight": 42,
+      "fov": 35,
+      "width": 512,
+      "height": 512,
+      "lockAspect": false,
+      "cropEnabled": false,
+      "crop": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 1,
+        "y2": 1
+      },
+      "cropOutputMode": "exact",
+      "autoCrop": false,
+      "autoCropPadding": 8,
+      "shading": true,
+      "brightness": 50,
+      "lightSide": 0,
+      "lightColor": "#ffffff",
+      "antiAliasing": "ssaa2",
+      "pixelate": 1
+    },
+    {
+      "id": "player_portrait",
+      "name": "Портрет / Голова",
+      "projection": "orthographic",
+      "target": [
+        0,
+        27.5,
+        0
+      ],
+      "yaw": 20,
+      "pitch": 8,
+      "distance": 48,
+      "roll": 0,
+      "position": [
+        -16.257,
+        34.18,
+        -44.666
+      ],
+      "orthoHeight": 13,
+      "fov": 35,
+      "width": 256,
+      "height": 256,
+      "lockAspect": false,
+      "cropEnabled": false,
+      "crop": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 1,
+        "y2": 1
+      },
+      "cropOutputMode": "exact",
+      "autoCrop": false,
+      "autoCropPadding": 8,
+      "shading": true,
+      "brightness": 50,
+      "lightSide": 0,
+      "lightColor": "#ffffff",
+      "antiAliasing": "ssaa2",
+      "pixelate": 1
+    },
+    {
+      "id": "player_persp_3d",
+      "name": "Перспектива 3D",
+      "projection": "perspective",
+      "target": [
+        0,
+        16,
+        0
+      ],
+      "yaw": 28,
+      "pitch": 12,
+      "distance": 68,
+      "roll": 0,
+      "position": [
+        -31.226,
+        30.138,
+        -58.728
+      ],
+      "orthoHeight": 38,
+      "fov": 32,
+      "width": 512,
+      "height": 512,
+      "lockAspect": false,
+      "cropEnabled": false,
+      "crop": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 1,
+        "y2": 1
+      },
+      "cropOutputMode": "exact",
+      "autoCrop": false,
+      "autoCropPadding": 8,
+      "shading": true,
+      "brightness": 50,
+      "lightSide": 0,
+      "lightColor": "#ffffff",
+      "antiAliasing": "ssaa2",
+      "pixelate": 1
+    },
+    {
+      "id": "preset_mx87jvrc_wxy1",
+      "name": "Спрайт 7",
+      "projection": "orthographic",
+      "target": [
+        1.24,
+        18.01,
+        0.02
+      ],
+      "yaw": 0.35,
+      "pitch": 1.5,
+      "distance": 64,
+      "roll": 0,
+      "position": [
+        0.849,
+        19.685,
+        -63.957
+      ],
+      "orthoHeight": 34.52,
+      "fov": 35,
+      "width": 512,
+      "height": 512,
+      "lockAspect": false,
+      "cropEnabled": false,
+      "crop": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 1,
+        "y2": 1
+      },
+      "cropOutputMode": "exact",
+      "autoCrop": false,
+      "autoCropPadding": 8,
+      "shading": true,
+      "brightness": 49,
+      "lightSide": 0,
+      "lightColor": "#ffffff",
+      "antiAliasing": "ssaa2",
+      "pixelate": 1
+    }
+  ]
+}

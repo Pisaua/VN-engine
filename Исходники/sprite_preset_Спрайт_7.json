@@ -1,0 +1,40 @@
+{
+  "id": "preset_mx87jvrc_wxy1",
+  "name": "Спрайт 7",
+  "projection": "orthographic",
+  "target": [
+    1.24,
+    18.01,
+    0.02
+  ],
+  "yaw": 0.35,
+  "pitch": 1.5,
+  "distance": 64,
+  "roll": 0,
+  "position": [
+    0.849,
+    19.685,
+    -63.957
+  ],
+  "orthoHeight": 34.52,
+  "fov": 35,
+  "width": 512,
+  "height": 512,
+  "lockAspect": false,
+  "cropEnabled": false,
+  "crop": {
+    "x1": 0,
+    "y1": 0,
+    "x2": 1,
+    "y2": 1
+  },
+  "cropOutputMode": "exact",
+  "autoCrop": false,
+  "autoCropPadding": 8,
+  "shading": true,
+  "brightness": 49,
+  "lightSide": 0,
+  "lightColor": "#ffffff",
+  "antiAliasing": "ssaa2",
+  "pixelate": 1
+}
